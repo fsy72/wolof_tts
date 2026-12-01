@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Manrope', sans-serif;
+  color: #1c1917;
+  background-color: #f7f5f0;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Manrope', sans-serif;
+}
+
+html.dark {
+  color: #f5f2eb;
+  background-color: #121110;
+  color-scheme: dark;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Manrope', sans-serif;
+  background-color: #f7f5f0;
+  color: #1c1917;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html.dark body {
+  background-color: #121110;
+  color: #f5f2eb;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(217, 119, 6, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 90%, rgba(180, 83, 9, 0.05), transparent);
+  background-attachment: fixed;
+}
+
+.eyebrow {
+  color: #a16207;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+html.dark .eyebrow {
+  color: #fbbf24;
+}
+
+.range {
+  accent-color: #b45309;
+}
+
+html.dark .range {
+  accent-color: #f59e0b;
+}
+
+button:focus-visible,
+textarea:focus-visible,
+input:focus-visible {
+  outline: 2px solid #b45309;
+  outline-offset: 2px;
+}
+
+html.dark button:focus-visible,
+html.dark textarea:focus-visible,
+html.dark input:focus-visible {
+  outline-color: #f59e0b;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 99px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #3b3733;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #524c46;
+}
