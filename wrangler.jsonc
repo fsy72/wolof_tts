@@ -1,8 +1,13 @@
 {
   "name": "wolof-tts",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  "vars": {
+    "API_ORIGIN": "https://tanning-sushi-sandstone.ngrok-free.dev"
+  },
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
   }
 }
