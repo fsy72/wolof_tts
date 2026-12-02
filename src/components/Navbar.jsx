@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, Sun, Volume2 } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 
 export default function Navbar({ serverStatus, isDark, onToggleTheme }) {
   const label = serverStatus.online
@@ -15,8 +15,14 @@ export default function Navbar({ serverStatus, isDark, onToggleTheme }) {
           href="#top"
           className="flex items-center gap-3 text-stone-950 transition-colors dark:text-stone-50"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-700 text-white shadow-sm dark:bg-amber-500 dark:text-stone-950">
-            <Volume2 className="h-4 w-4" />
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 text-[#fffbeb] shadow-sm">
+            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true">
+              <rect x="3" y="6.5" width="2.5" height="11" rx="1.25" />
+              <rect x="6.75" y="9" width="2.5" height="6" rx="1.25" opacity="0.9" />
+              <rect x="10.75" y="4.5" width="2.5" height="15" rx="1.25" />
+              <rect x="14.75" y="9" width="2.5" height="6" rx="1.25" opacity="0.9" />
+              <rect x="18.5" y="6.5" width="2.5" height="11" rx="1.25" />
+            </svg>
           </span>
           <span className="text-xl font-bold tracking-tight">
             Wolof Voice
